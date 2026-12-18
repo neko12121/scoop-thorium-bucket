@@ -1,5 +1,5 @@
 {
-  "version": "158.0.8127.41",
+  "version": "159.0.8154.74",
   "description": "Thorium Browser SSE3 beta portable build",
   "homepage": "https://thorium.rocks",
   "license": "BSD-3-Clause",
@@ -10,8 +10,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gz83/thorium/releases/download/M158.0.8127.41/Thorium_SSE3_158.0.8127.41.zip",
-      "hash": "9cada5e6eddb242ef09e54dfeecd483dedad3c81b8a6a26a24b06fe31a83de2e",
+      "url": "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/Thorium_SSE3_159.0.8154.74.zip",
+      "hash": "76f728f129b1eb3e87f5396e853c07a64c1b0b350a8f4207707c05bbc4bd46cf",
       "extract_dir": "BIN"
     }
   },
